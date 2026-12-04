@@ -1,0 +1,36 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #05070f; color: #eaf2ff; font-family: "Segoe UI", Arial, sans-serif; }
+#app { width: 1280px; height: 720px; margin: 0 auto; padding: 10px 14px; display: flex; flex-direction: column; gap: 8px; }
+#topbar { display: flex; align-items: center; gap: 18px; background: #0b1226; border: 1px solid #27406e; border-radius: 10px; padding: 8px 14px; }
+#brand h1 { font-size: 26px; letter-spacing: 2px; color: #ffd75e; }
+#brand p { font-size: 13px; color: #a9c4ee; }
+.stat { margin-left: auto; text-align: center; min-width: 96px; background: #0e1a38; border: 1px solid #2c4a82; border-radius: 8px; padding: 4px 8px; }
+.stat + .stat { margin-left: 0; }
+.stat-label { display: block; font-size: 11px; letter-spacing: 2px; color: #8fb3e8; }
+.stat-value { display: block; font-size: 30px; font-weight: 700; color: #ffffff; line-height: 1.1; }
+#fuelValue.low { color: #ff6b6b; }
+#stage { display: flex; gap: 10px; }
+#mapWrap { position: relative; }
+#map { display: block; background: #03050c; border: 1px solid #27406e; border-radius: 10px; }
+#banner { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); background: rgba(20, 32, 8, 0.92); border: 2px solid #ffd75e; color: #ffe89a; font-size: 19px; font-weight: 700; padding: 10px 18px; border-radius: 10px; white-space: nowrap; }
+#summary { position: absolute; top: 70px; left: 495px; width: 385px; background: rgba(8, 14, 32, 0.97); border: 2px solid #ffd75e; border-radius: 12px; padding: 18px 22px; text-align: center; }
+#summary h2 { color: #ffd75e; font-size: 24px; margin-bottom: 10px; }
+#summaryBody { font-size: 16px; line-height: 1.55; margin-bottom: 14px; }
+#panel { flex: 1; background: #0b1226; border: 1px solid #27406e; border-radius: 10px; padding: 7px 12px; }
+#panel h2 { font-size: 12px; letter-spacing: 2px; color: #8fb3e8; margin: 4px 0 3px; }
+#panel ul { list-style: none; font-size: 14px; line-height: 1.32; }
+#nearest li { color: #ffffff; }
+#nearest .dist { color: #ffd75e; font-weight: 700; }
+#cargoList li { color: #cfe2ff; }
+#rankBox { margin-top: 8px; background: #0e1a38; border-radius: 8px; padding: 7px 9px; }
+#rankName { font-size: 16px; font-weight: 700; color: #ffd75e; }
+#rankBar { height: 10px; background: #1a2c52; border-radius: 5px; margin: 5px 0; overflow: hidden; }
+#rankFill { height: 100%; width: 0%; background: #57d977; }
+#rankNext { font-size: 12px; color: #a9c4ee; }
+#buttons { display: flex; flex-direction: column; gap: 5px; margin-top: 7px; }
+button { background: #1c3a73; color: #ffffff; border: 1px solid #4a76c4; border-radius: 8px; font-size: 14px; font-weight: 700; padding: 5px 10px; cursor: pointer; }
+button:hover { background: #26509c; }
+.controls { font-size: 12.5px; line-height: 1.38; color: #cfe2ff; }
+#logBox { height: 112px; background: #0b1226; border: 1px solid #27406e; border-radius: 10px; padding: 6px 14px; }
+#logBox h2 { font-size: 12px; letter-spacing: 2px; color: #8fb3e8; }
+#log { list-style: none; font-family: Consolas, monospace; font-size: 15px; line-height: 1.45; color: #b8ffd0; }
