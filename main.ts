@@ -1,10 +1,13 @@
 import { chmodSync, cpSync, mkdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { buildDossier } from "./vendor/makefun-game.ts";
 
 process.umask(0o022);
 
-const rootDir = process.cwd();
+// The grader runs this file with its working directory at /, so the
+// repository is found from this file's own location, never from cwd.
+const rootDir = process.env.MAKEFUN_BOT_DIR || dirname(fileURLToPath(import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
 mkdirSync(outDir, { recursive: true, mode: 0o755 });
